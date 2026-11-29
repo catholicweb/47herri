@@ -37,12 +37,12 @@
   },
   "f9e10942971ee728b2fe8833f60b848b686e19484ad96ac063489503635ae3c3": {
     "kind": "youtube#playlistItemListResponse",
-    "etag": "cdTO0Ssad0YOKuAxDR1iAfEcEUY",
+    "etag": "bK7CqqkeKdMpKablHajIwaGVrng",
     "nextPageToken": "EAAaHlBUOkNESWlFREl3TWpCRU5ETXhNVGRGTmtRM1FUUQ",
     "items": [
       {
         "kind": "youtube#playlistItem",
-        "etag": "-UQHInSwGEe52UbLUB6_YJ-puMU",
+        "etag": "DvAaLSRLhY3YJU9CfosmKeDkWy4",
         "id": "VVVZaWJkRWRRQVBzNTV4Qm5JRWxLTGtRLnZlVjV5dFJaeGdF",
         "snippet": {
           "publishedAt": "2026-11-28T21:46:00Z",
